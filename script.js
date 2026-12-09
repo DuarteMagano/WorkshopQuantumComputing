@@ -17,8 +17,12 @@
   const renderGeneralContent = () => {
     byId("page-title").textContent = content.title;
     byId("hero-host").textContent = content.host;
-    byId("hero-dates").textContent = content.dates;
-    byId("hero-location").textContent = content.location;
+    document.querySelectorAll("[data-hero-dates]").forEach((node) => {
+      node.textContent = content.dates;
+    });
+    document.querySelectorAll("[data-hero-location]").forEach((node) => {
+      node.textContent = content.location;
+    });
 
     const about = byId("about-copy");
     content.about.forEach((paragraph) => about.append(element("p", "", paragraph)));

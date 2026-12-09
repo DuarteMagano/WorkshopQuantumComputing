@@ -173,6 +173,10 @@ h2 {
   grid-template-columns: 1fr 1fr;
 }
 
+.hero-details-mobile {
+  display: none;
+}
+
 .hero-details p {
   margin: 0;
   padding: 0.8rem 1rem 0 0;
@@ -552,20 +556,39 @@ h2 {
   }
 
   .hero {
-    min-height: 46rem;
+    min-height: auto;
     padding-top: 8.5rem;
     grid-template-columns: 1fr;
-    grid-template-rows: auto 1fr auto;
+    grid-template-rows: auto 21rem auto;
+    row-gap: 2rem;
+  }
+
+  .hero-copy {
+    align-self: start;
   }
 
   .hero-drawing {
-    position: absolute;
+    position: relative;
     z-index: 0;
-    right: -4rem;
-    bottom: 5.5rem;
-    width: 21rem;
+    right: auto;
+    bottom: auto;
+    width: calc(100% + var(--side));
     min-height: 21rem;
+    margin-right: calc(-1 * var(--side));
+    align-self: stretch;
+    justify-self: stretch;
+    overflow: hidden;
     opacity: 0.48;
+  }
+
+  .hero-details-desktop {
+    display: none;
+  }
+
+  .hero-details-mobile {
+    display: grid;
+    width: 100%;
+    max-width: none;
   }
 
   .orbit-large {
@@ -599,26 +622,12 @@ h2 {
 
 @media (max-width: 720px) {
   .hero {
-    min-height: auto;
     padding-top: 7rem;
-    grid-template-rows: auto 18rem;
-    row-gap: 2rem;
-  }
-
-  .hero-copy {
-    align-self: start;
+    grid-template-rows: auto 18rem auto;
   }
 
   .hero-drawing {
-    position: relative;
-    right: auto;
-    bottom: auto;
-    width: calc(100% + var(--side));
     min-height: 18rem;
-    margin-right: calc(-1 * var(--side));
-    align-self: stretch;
-    justify-self: stretch;
-    overflow: hidden;
   }
 }
 

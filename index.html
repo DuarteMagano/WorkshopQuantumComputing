@@ -9,7 +9,7 @@
     />
     <meta name="theme-color" content="#f4f4f1" />
     <title>Porto Workshop on Quantum Computing</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=6" />
     <script defer src="content/site.js"></script>
     <script defer src="content/programme.js"></script>
     <script defer src="content/speakers.js"></script>
@@ -36,9 +36,9 @@
         <div class="hero-copy">
           <p class="eyebrow" id="hero-host"></p>
           <h1 id="page-title"></h1>
-          <div class="hero-details" aria-label="Event details">
-            <p id="hero-dates"></p>
-            <p id="hero-location"></p>
+          <div class="hero-details hero-details-desktop" aria-label="Event details">
+            <p id="hero-dates" data-hero-dates></p>
+            <p id="hero-location" data-hero-location></p>
           </div>
         </div>
 
@@ -51,6 +51,11 @@
           <span class="orbit orbit-small">
             <span class="point point-b"></span>
           </span>
+        </div>
+
+        <div class="hero-details hero-details-mobile" aria-label="Event details">
+          <p data-hero-dates></p>
+          <p data-hero-location></p>
         </div>
 
       </section>
