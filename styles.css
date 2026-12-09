@@ -250,8 +250,9 @@ h2 {
 }
 
 .point-b {
-  bottom: 25%;
-  left: 18%;
+  top: 95%;
+  left: 29%;
+  transform: translate(-50%, -50%);
 }
 
 .section {
@@ -593,6 +594,31 @@ h2 {
 
   .logo-list {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .hero {
+    min-height: auto;
+    padding-top: 7rem;
+    grid-template-rows: auto 18rem;
+    row-gap: 2rem;
+  }
+
+  .hero-copy {
+    align-self: start;
+  }
+
+  .hero-drawing {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: calc(100% + var(--side));
+    min-height: 18rem;
+    margin-right: calc(-1 * var(--side));
+    align-self: stretch;
+    justify-self: stretch;
+    overflow: hidden;
   }
 }
 
