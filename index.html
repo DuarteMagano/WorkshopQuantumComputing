@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Porto Workshop on Quantum Computing — 11–12 February 2027 at the University of Porto."
+    />
+    <meta name="theme-color" content="#f4f4f1" />
+    <title>Porto Workshop on Quantum Computing</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="content/site.js"></script>
+    <script defer src="content/programme.js"></script>
+    <script defer src="content/speakers.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        Menu
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#programme">Programme</a>
+        <a href="#speakers">Speakers</a>
+        <a href="#practical">Practical info</a>
+        <a href="#organization">Organization</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow" id="hero-host"></p>
+          <h1 id="page-title"></h1>
+          <div class="hero-details" aria-label="Event details">
+            <p id="hero-dates"></p>
+            <p id="hero-location"></p>
+          </div>
+        </div>
+
+        <div class="hero-drawing" aria-hidden="true">
+          <span class="axis axis-horizontal"></span>
+          <span class="axis axis-vertical"></span>
+          <span class="orbit orbit-large">
+            <span class="point point-a"></span>
+          </span>
+          <span class="orbit orbit-small"></span>
+          <span class="point point-b"></span>
+        </div>
+
+      </section>
+
+      <section id="about" class="section section-about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <p class="section-label">About</p>
+          <h2 id="about-title">A meeting point for quantum computing research.</h2>
+        </div>
+        <div id="about-copy" class="section-copy about-copy"></div>
+      </section>
+
+      <section id="programme" class="section" aria-labelledby="programme-title">
+        <div class="section-heading compact-heading">
+          <p class="section-label">Programme</p>
+          <h2 id="programme-title">Two days in Porto.</h2>
+        </div>
+        <div id="programme-content" class="programme-grid"></div>
+      </section>
+
+      <section id="speakers" class="section" aria-labelledby="speakers-title">
+        <div class="section-heading compact-heading">
+          <p class="section-label">Speakers</p>
+          <h2 id="speakers-title">Researchers across institutions.</h2>
+        </div>
+        <div id="speaker-list" class="speaker-list"></div>
+      </section>
+
+      <section id="practical" class="section" aria-labelledby="practical-title">
+        <div class="section-heading compact-heading">
+          <p class="section-label">Practical info</p>
+          <h2 id="practical-title">Plan your visit.</h2>
+        </div>
+        <dl id="practical-list" class="practical-list"></dl>
+      </section>
+
+      <section id="organization" class="section organization" aria-labelledby="organization-title">
+        <div class="section-heading compact-heading">
+          <p class="section-label">Organization</p>
+          <h2 id="organization-title">Reach out to us.</h2>
+        </div>
+
+        <div class="organization-body">
+          <div>
+            <p class="micro-label">Organising committee</p>
+            <ul id="organizer-list" class="name-list"></ul>
+          </div>
+          <div>
+            <p class="micro-label">Contact</p>
+            <a id="contact-link" class="contact-link" href=""></a>
+            <p class="contact-note">For registration, parking requests, and general enquiries.</p>
+          </div>
+        </div>
+
+        <div id="logo-list" class="logo-list" aria-label="Organizing institutions"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Porto Workshop on Quantum Computing</p>
+      <p>University of Porto · 2027</p>
+    </footer>
+  </body>
+</html>
